@@ -36,6 +36,9 @@ jobs:
           numpy-version: "1.26.4"
         - python-version: "3.14"
           numpy-version: "1.26.4"
+        # NumPy before 2.3.2 does not support Python 3.14 and can corrupt arrays there
+        - python-version: "3.14"
+          numpy-version: "2.2.6"
         - python-version: "3.13"
           jax-version: "0.4.20"
         - python-version: "3.14"
